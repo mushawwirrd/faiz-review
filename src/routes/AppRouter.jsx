@@ -9,9 +9,9 @@ function AppRouter() {
 
 
     return (
-        <BrowserRouter>
+        <BrowserRouter >
             <Routes>
-                <Route path="/muru/" element={<Layout />}>
+                <Route path="/faiz-review/" element={<Layout />}>
 
                     <Route index element={<Content />} />
 

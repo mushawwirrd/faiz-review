@@ -6,7 +6,6 @@ import Footer from "./Footer"
 import { useEffect, useState } from 'react'
 
 function Content() {
-    const [isOpenMenu, setOpenMenu] = useState(false)
     const [data, setData] = useState()
 
     useEffect(() => {
